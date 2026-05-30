@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Marcel 👋
 
-<!--
-**eggoeggerson/eggoeggerson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT generalist by day, learning my way into security by night.
 
-Here are some ideas to get you started:
+### 🔧 What I'm into
+- Self-hosting & homelab tinkering (Proxmox, Docker, all the things)
+- Web security & offensive security fundamentals
+- Building small tools and breaking things in a lab
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently learning
+- PortSwigger Web Security Academy
+- TryHackMe & HackTheBox
+- Active Directory attacks in my homelab
+
+### 📫 Find me
+- X: [@eggoeggerson](https://x.com/eggoeggerson)
+- LinkedIn: [eggoeggerson](https://linkedin.com/in/eggoeggerson)
+
+<!--Learning in public. Slowly but steady.-->
